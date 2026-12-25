@@ -1,0 +1,7 @@
+name: GamerPower Free Games
+repo: https://github.com/footvaalvica/matrix-free-stuff-bot
+license: MIT
+author: footvaalvica
+description: Posts free PC game giveaways from GamerPower to a Matrix room.
+antifeatures: []
+public_instances: []
